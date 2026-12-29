@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bancos do Brasil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="pagina">
+    <header>
+      <h1>Bancos do Brasil</h1>
+      <p id="contagem" aria-live="polite">Carregando…</p>
+    </header>
+
+    <div class="controles">
+      <input id="busca" type="search" placeholder="Buscar por nome, código ou ISPB" autocomplete="off"
+        aria-label="Buscar banco">
+      <select id="ordem" aria-label="Ordenar por">
+        <option value="name">Ordenar por nome</option>
+        <option value="code">Ordenar por código</option>
+        <option value="ispb">Ordenar por ISPB</option>
+      </select>
+    </div>
+
+    <div class="tabela-area">
+      <table>
+        <thead>
+          <tr>
+            <th>Código</th>
+            <th>Nome</th>
+            <th>ISPB</th>
+            <th>Nome completo</th>
+          </tr>
+        </thead>
+        <tbody id="lista"></tbody>
+      </table>
+    </div>
+    <p id="aviso" class="aviso" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
